@@ -1,0 +1,6 @@
+{
+  "name": "Carepill",
+  "description": "A mobile-first medication reminder app designed for older adults.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
